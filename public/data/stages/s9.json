@@ -1,0 +1,146 @@
+{
+ "id": "S9",
+ "panels": [
+  {
+   "head": "The stone.",
+   "people": [
+    "curtis",
+    "susannah"
+   ],
+   "events": [
+    "1847-04-05",
+    "1851-01-15"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.04,
+   "blocks": [
+    {
+     "type": "stone",
+     "stones": [
+      {
+       "name": [
+        "Curtis",
+        "Battles"
+       ],
+       "died": "5 April 1847",
+       "aged": "Aged 78"
+      },
+      {
+       "name": [
+        "Susan Bates",
+        "Battles"
+       ],
+       "died": "15 January 1851",
+       "aged": "Aged 88",
+       "hers": true
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "style": "inline",
+     "items": [
+      {
+       "t": "photograph to come — Find a Grave"
+      },
+      {
+       "t": "226130766",
+       "url": "https://www.findagrave.com/memorial/226130766"
+      },
+      {
+       "t": "226130781",
+       "url": "https://www.findagrave.com/memorial/226130781"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "Four words.",
+   "people": [
+    "susannah"
+   ],
+   "events": [
+    "1851-01-15"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.32,
+   "blocks": [
+    {
+     "type": "quote",
+     "text": "killed by cars, March 11, 1851",
+     "who": ""
+    },
+    {
+     "type": "text",
+     "paras": [
+      "Her grandson Emery, nineteen, eight weeks after her burial. [V: Bass p.116]"
+     ],
+     "size": "cap"
+    }
+   ],
+   "width": "medium"
+  },
+  {
+   "head": "The dates.",
+   "people": [
+    "curtis",
+    "susannah"
+   ],
+   "events": [
+    "1847-04-05",
+    "1851-01-15"
+   ],
+   "places": [],
+   "drop": 0.1,
+   "blocks": [
+    {
+     "type": "list",
+     "style": "days",
+     "items": [
+      {
+       "k": "Monday 5 April 1847",
+       "t": "Curtis, 78 [V: headstone; Find a Grave 226130766]"
+      },
+      {
+       "k": "Wednesday 15 January 1851",
+       "t": "her: the stone says 88; she had said 84 [V: Find a Grave 226130781; her age from 1766, her own count (W.17245 p.6; W.25,345 p.12)]"
+      }
+     ]
+    }
+   ],
+   "width": "medium"
+  },
+  {
+   "head": "Braintree Hill.",
+   "people": [
+    "susannah",
+    "curtis"
+   ],
+   "events": [],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.04,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "meeting-house",
+       "h": 0.56
+      },
+      {
+       "id": "hills",
+       "h": 0.36
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

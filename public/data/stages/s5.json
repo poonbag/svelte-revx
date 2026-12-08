@@ -1,0 +1,262 @@
+{
+ "id": "S5",
+ "panels": [
+  {
+   "head": "The house passes.",
+   "people": [
+    "curtis",
+    "mary",
+    "john"
+   ],
+   "events": [
+    "1792-12-14"
+   ],
+   "places": [
+    "stoughton"
+   ],
+   "drop": 0.04,
+   "blocks": [
+    {
+     "type": "quote",
+     "text": "his widow, the Mother of my wife, has constantly resided in my family since the death of my Father",
+     "who": "Curtis, 1837, of her mother",
+     "by": "curtis",
+     "page": "53915702-p07"
+    }
+   ],
+   "width": "medium"
+  },
+  {
+   "head": "John Battles dies.",
+   "people": [
+    "john",
+    "mary"
+   ],
+   "events": [
+    "1792-12-14"
+   ],
+   "places": [
+    "stoughton"
+   ],
+   "drop": 0.36,
+   "blocks": [
+    {
+     "type": "quote",
+     "text": "with whom she lived about ten years when he died on the 14th of December 1792",
+     "who": "Mary, 1837",
+     "by": "mary",
+     "page": "53915702-p04"
+    }
+   ],
+   "width": "medium",
+   "margin": "DATA/family_clock.csv has the 11th; the page has the 14th, and the page wins."
+  },
+  {
+   "head": "Eight children.",
+   "people": [
+    "susannah",
+    "curtis",
+    "charlotte"
+   ],
+   "events": [
+    "1792-12-14",
+    "1813-06-01"
+   ],
+   "places": [
+    "stoughton"
+   ],
+   "drop": 0.08,
+   "blocks": [
+    {
+     "type": "timeline",
+     "from": 1788.4,
+     "to": 1813.6,
+     "ticks": [
+      1790,
+      1795,
+      1800,
+      1805,
+      1810
+     ],
+     "w": 600,
+     "points": [
+      {
+       "at": 1790.225,
+       "label": "Lucy",
+       "sub": "",
+       "dated": false,
+       "title": "1. Lucy, no year in Bass · m. (1) Nathan Henry; (2) Reuben Rano · d. “dead” by 1883"
+      },
+      {
+       "at": 1792,
+       "label": "Charlotte",
+       "sub": "25",
+       "dated": true,
+       "title": "2. Charlotte, b. 1792 (Find a Grave) · m. 10 Nov 1819, Arunah Spear · d. 1876"
+      },
+      {
+       "at": 1795.775,
+       "label": "John",
+       "sub": "",
+       "dated": false,
+       "title": "3. John, no year in Bass · m. 10 Feb 1825, Eunice Neff; eight children · d. 7 Apr 1865"
+      },
+      {
+       "at": 1799.55,
+       "label": "James Bates",
+       "sub": "32",
+       "dated": true,
+       "title": "4. James Bates, b. 20 Jul 1799 · m. (1) 1 Dec 1831, Hannah Spear; (2) 1849, Esther Thayer · d. 14 Apr 1883"
+      },
+      {
+       "at": 1801.275,
+       "label": "Nancy",
+       "sub": "",
+       "dated": false,
+       "title": "5. Nancy, no year in Bass · m. 5 Apr 1832, Hiram Bass · d. 28 Apr 1882"
+      },
+      {
+       "at": 1803,
+       "label": "Beriah",
+       "sub": "36",
+       "dated": true,
+       "title": "6. Beriah, b. 2 Jan 1803 · m. 12 Sep 1821, Betsey Hunt; nine children · d. 17 Jun 1879"
+      },
+      {
+       "at": 1806,
+       "label": "Mary",
+       "sub": "39",
+       "dated": true,
+       "title": "7. Mary, b. 1 Jan 1806 · m. 19 Dec 1822, William H. Brown · d. 9 Mar 1881"
+      },
+      {
+       "at": 1809.71,
+       "label": "Curtis Jr.",
+       "sub": "",
+       "dated": false,
+       "title": "8. Curtis Jr., no year in Bass · m. 28 Mar 1832, Relief Hunt; “went West about 1843; now dead” · d. before 1883"
+      }
+     ],
+     "span": {
+      "from": 1788.45,
+      "to": 1813.42,
+      "startLabel": "1788 · m.",
+      "endLabel": "north"
+     },
+     "ages": {
+      "label": "her age",
+      "fromPoints": true
+     },
+     "legend": [
+      [
+       "dot",
+       "dated"
+      ],
+      [
+       "hollow",
+       "no year in Bass: set in his order"
+      ]
+     ],
+     "aria": "Her eight children, 1792–1813, in Bass’s order; her age under each dated birth"
+    },
+    {
+     "type": "note",
+     "text": "Bass, History of Braintree, Vermont, 1883, pp. 115–117; Find a Grave 226130781.",
+     "style": "src"
+    }
+   ],
+   "margin": "WikiTree gives Curtis Jr. a birth “c.1812”; Bass gives no year, so the strip gives none."
+  },
+  {
+   "head": "The ghost.",
+   "people": [
+    "hannah",
+    "john",
+    "curtis"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.42,
+   "blocks": [
+    {
+     "type": "tagline",
+     "id": "hannah",
+     "text": "1730–1784?",
+     "size": "s"
+    },
+    {
+     "type": "text",
+     "paras": [
+      "Dead 1784 by the tree — or before 1782 by the file. [U]"
+     ],
+     "size": "cap"
+    }
+   ],
+   "width": "narrow"
+  },
+  {
+   "head": "No further family data.",
+   "people": [
+    "curtis",
+    "john",
+    "james"
+   ],
+   "events": [
+    "1788-06-01"
+   ],
+   "places": [],
+   "drop": 0.14,
+   "blocks": [
+    {
+     "type": "ink",
+     "crop": "noFurther",
+     "w": 460
+    },
+    {
+     "type": "ref",
+     "text": "and there the card ends",
+     "page": "53915702-p09"
+    }
+   ]
+  },
+  {
+   "head": "A poor house.",
+   "people": [
+    "samuelAllen",
+    "susannah"
+   ],
+   "events": [
+    "1813-06-01"
+   ],
+   "places": [
+    "braintreeMA"
+   ],
+   "drop": 0.3,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "poorhouse",
+       "h": 0.18,
+       "round": true
+      },
+      {
+       "id": "seal",
+       "h": 0.12,
+       "round": true
+      }
+     ]
+    },
+    {
+     "type": "quote",
+     "text": "he was a man of very poor health",
+     "who": "Susannah, 1845",
+     "by": "susannah",
+     "crop": "poorHouse"
+    }
+   ],
+   "width": "medium"
+  }
+ ]
+}

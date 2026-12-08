@@ -1,0 +1,35 @@
+<!doctype html>
+<!--
+  embed-test.html — a pretend Webflow page, to test the BUILT app before you paste it into
+  Webflow. Run `npm run build`, then `npm run preview`, and open /embed-test.html.
+  The three lines between the ✂ marks are exactly what goes into Webflow (with your Vercel
+  address instead of "/").
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Embed test · Her Mark</title>
+    <style>
+      /* Webflow-ish styles, to prove the app's CSS doesn't leak out and the page's doesn't leak in */
+      body { margin: 0; font-family: Arial, sans-serif; color: #333; }
+      h1, p { padding: 0 40px; }
+      h1 { font-size: 48px; color: navy; }
+      p { font-size: 18px; max-width: 40em; }
+      button { background: orange; }
+    </style>
+  </head>
+  <body>
+    <h1>My portfolio (pretend Webflow page)</h1>
+    <p>This text is above the embed. Its font and colours must not change when the app loads.</p>
+
+    <!-- ✂ — from here … -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap" />
+    <link rel="stylesheet" href="/her-mark.css" />
+    <div data-her-mark data-base="/"></div>
+    <script src="/her-mark.js" defer></script>
+    <!-- … to here — ✂ -->
+
+    <p>This text is below the embed. Scroll down past the app to see it.</p>
+  </body>
+</html>

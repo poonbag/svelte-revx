@@ -1,0 +1,783 @@
+{
+ "start": {
+  "kicker": "a work of creative nonfiction",
+  "title": "HER MARK",
+  "subtitle": "Susannah Battles, 1766–1851 · The only thing she ever wrote.",
+  "lead": "Somewhere in the 80,000 Revolutionary War pension files the Smithsonian put online, [? To verify: this bundle credits the scans to the National Archives and the OCR to Revolution Crossroads on Hugging Face] a woman who couldn’t write made an X.",
+  "punch": "It was enough to rebuild her whole world.",
+  "begin": "begin",
+  "beginWhat": "the cast, then her life, stage by stage",
+  "beginOr": "or click a stage of her life on the ring",
+  "about": "About · method · sources"
+ },
+ "ring": {
+  "keyTitle": "Painted key · her life, one colour a stage, by its first year · lemon = the subject",
+  "keyNote": "One scale, 1764–1851; the country inside, her life outside.",
+  "angel": {
+   "src": "remake/angel.webp",
+   "caption": "the angel of history · click for how this was made.",
+   "alt": "Paul Klee, Angelus Novus, 1920: an angel facing us, wings open."
+  },
+  "pictures": [
+   {
+    "stage": "S1",
+    "plate": "old-ship"
+   },
+   {
+    "stage": "S2",
+    "plate": "lexington"
+   },
+   {
+    "stage": "S3",
+    "plate": "saltbox"
+   },
+   {
+    "stage": "S6",
+    "plate": "farmhouse"
+   },
+   {
+    "stage": "S7",
+    "page": "53915702-p06",
+    "label": "Susannah’s 1837 affidavit",
+    "credit": "W.17245 p. 6 · National Archives"
+   },
+   {
+    "stage": "S9",
+    "plate": "meeting-house"
+   }
+  ]
+ },
+ "key": {
+  "marks": [
+   [
+    "V",
+    "a page says it"
+   ],
+   [
+    "U",
+    "a tree or an inference"
+   ],
+   [
+    "F",
+    "invented"
+   ]
+  ],
+  "verify": "to verify",
+  "lit": "lit"
+ },
+ "stages": [
+  {
+   "id": "S0",
+   "feel": "record",
+   "name": "Before her",
+   "years": "1764–66",
+   "y0": 1764,
+   "y1": 1766,
+   "colour": "wash",
+   "slot": "Before she existed, she was a line in a book: a purpose of marriage, June 16, 1764, in fair, legible figures.",
+   "story": [
+    "In 1764 a man of Hingham and a woman of Weymouth told the town they meant to marry, and the town wrote it down. [V] That is all the page says, and it is almost all we have of them as a couple: no wedding, no church, no record that survived — when the Pension Office asked for proof seventy-three years later, the clerk could certify only the intention, “with the exception of the date,” which he swears to separately, as if a number were a witness. [V] She was twenty-two. [V] He was nineteen, if the DAR’s later note is right, and large; the men who served with him would remember him as “the infant,” ironically. [U/V: age from p.32, later hand; “the infant” from Lot Marsh, p.17] Two years and four months after the notice, their daughter was born. [V]"
+   ],
+   "memento": {
+    "date": "1764-06-16",
+    "place": "Hingham, Mass.",
+    "pre": true,
+    "lat": 42.2418,
+    "lon": -70.8898
+   },
+   "people": [
+    "james",
+    "mary"
+   ],
+   "ringLabel": [
+    "Before her"
+   ],
+   "map": {
+    "head": "Two towns, one line.",
+    "lit": [
+     "Hingham, Mass.",
+     "Weymouth, Mass.",
+     "edge of Hingham, Weymouth line"
+    ]
+   }
+  },
+  {
+   "id": "S1",
+   "feel": "home",
+   "name": "A child in Hingham",
+   "years": "1766–75",
+   "y0": 1766,
+   "y1": 1775,
+   "colour": "teal",
+   "slot": "A girl on the line between two towns, in a house that belonged to one and prayed in the other.",
+   "story": [
+    "Hingham in 1766 was a hundred and thirty years old, a shipbuilding and farming town on the South Shore with a wooden meetinghouse that is still standing. [U: dates to confirm] The Bateses lived at its edge, where it ran out into Weymouth, close enough to the line that she would say she was born in one town and grew up in the other, and both were right. [V] Nothing in the file describes her childhood; the file is not interested in children. [V] What it gives instead is the shape of the man in the house: very tall, very large, “a noted soldier,” “known by every body” — a father who filled a doorway. [V: Marsh, Hobart, Lane] She was eight when the war came to the beach at the end of her road. [V: 21 May 1775]"
+   ],
+   "memento": {
+    "date": "1766-10-04",
+    "place": "Hingham, Mass.",
+    "pre": true,
+    "note": "She was born into a Saturday. [V: weekday computed]",
+    "lat": 42.2418,
+    "lon": -70.8898
+   },
+   "people": [
+    "susannah",
+    "james",
+    "mary",
+    "hingham"
+   ],
+   "ringLabel": [
+    "A child",
+    "in Hingham"
+   ],
+   "map": {
+    "head": "Where"
+   }
+  },
+  {
+   "id": "S2",
+   "feel": "loss",
+   "brand": "DADDY",
+   "name": "Her father at the war",
+   "years": "1775–82",
+   "y0": 1775,
+   "y1": 1782,
+   "colour": "cobalt",
+   "slot": "Her father was the tallest man in the company, so they gave him the flag; she remembered the number on his buttons.",
+   "story": [
+    "A camp colour man carried the small flags that marked where a company’s tents stood and its line formed — the man you could see from anywhere in camp, which is what a very tall man was for. [U]",
+    "Mary “cannot state the place where her said husband died but she was informed of the fact by Genl. Lincoln’s post” and believed it was 1779 (p.3). [V] Susannah, fifteen, “remembers the buttons on his clothes were stamped the No. of the Regt.” (p.6). [V] The Pension Bureau’s card: “He died in service in May or June 1782” (p.9). [V] The roll: “sick in hospital at New Windsor,” December 1781. [V: Mass. Soldiers & Sailors] The three accounts do not agree on the year; the one man who was in the room gives the month and not the year. [V]"
+   ],
+   "margin": "Gardner does give a year, and doubts it: “in the month of May or June 1782, which I cannot state with certainty” (pp.26–27).",
+   "memento": {
+    "date": null,
+    "text": "May or June 1782",
+    "place": "West Point, N.Y.",
+    "pre": true,
+    "aw": "the Henan opening",
+    "lat": 41.3915,
+    "lon": -73.956
+   },
+   "people": [
+    "james",
+    "susannah",
+    "mary",
+    "hobart",
+    "lane",
+    "pgardner",
+    "marsh",
+    "abigail"
+   ],
+   "ringLabel": [
+    "Her father",
+    "at the war"
+   ],
+   "map": {
+    "head": "The marches.",
+    "path": {
+     "who": "james",
+     "from": [
+      {
+       "lat": 42.2418,
+       "lon": -70.8898,
+       "place": "Hingham, Mass."
+      }
+     ]
+    },
+    "margin": "died in service, New York; his wife never learned where."
+   }
+  },
+  {
+   "id": "S3",
+   "feel": "home",
+   "name": "The Battles house",
+   "years": "1782–88",
+   "y0": 1782,
+   "y1": 1788,
+   "colour": "ceiling",
+   "slot": "The year her father died, her mother married again, and the girl moved fifteen miles inland into another woman’s kitchen.",
+   "story": [
+    "Mary Bates was forty when the post from General Lincoln’s camp told her she was a widow, and she did not wait long. [V: age from p.3; U: “did not wait long” assumes 1782 for both] By October 1782 she was Mary Battles, in a house at the corner of Stoughton where the road runs down to Randolph, with a husband of fifty-seven and his children already grown or growing. [V: Lane; U: the month; U: John’s age from WikiTree] One of them was nineteen. [V: Curtis b. 1769]",
+    "How Susannah, sixteen, took her mother’s second wedding the file does not say, because the file never asks a daughter what she felt; it asks only where she resided, and she answers that she resided with her mother, always. [V: p.6] [F follows:] Say she took it the way the house took her — as a fact of the floor. Say the first winter she learned which stairs spoke, and that the room she was given had been a girl’s room before, and the girl was dead or married, and nobody said which.",
+    "[Reportage, V:] In the pension archive, a widow who remarried is a “former widow,” and there are [n] of them; a widow’s child who then married the new husband’s child is rarer, and the files that describe it can be counted on two hands. [numbers from q2_5 and STEP_FAMILIES]"
+   ],
+   "blank": "q2_5, STEP_FAMILIES",
+   "margin": "Born 1769, Curtis was thirteen in October 1782; he was nineteen in 1788.",
+   "memento": {
+    "date": null,
+    "text": "1782",
+    "place": "Stoughton Corner, Mass.",
+    "pre": true,
+    "ground": "The ground at Stoughton Corner: [soil series], [drainage], till over granite — to fill from a second GROUND run on 42.1251, −71.1023.",
+    "lat": 42.1251,
+    "lon": -71.1023
+   },
+   "people": [
+    "mary",
+    "john",
+    "susannah",
+    "curtis",
+    "lane",
+    "hannah"
+   ],
+   "ringLabel": [
+    "The Battles",
+    "house"
+   ],
+   "map": {
+    "head": "Where.",
+    "lit": [
+     "Stoughton, Mass."
+    ],
+    "line": [
+     "edge of Hingham, Weymouth line",
+     "Stoughton, Mass."
+    ],
+    "margin": "Houghton Corner near Randolph — Leavitt Lane’s hand for Stoughton Corner [V] The drafts say fifteen miles inland, over the Blue Hills; the table’s two points are 12 miles apart as the crow flies."
+   }
+  },
+  {
+   "id": "S4",
+   "feel": "love",
+   "brand": "the boy she grew up with",
+   "mood": "romance",
+   "name": "Curtis’s wife",
+   "years": "1788–92",
+   "y0": 1788,
+   "y1": 1792,
+   "colour": "octagon",
+   "slot": "She married the boy across the hall. They had been under one roof six years; the file calls it “afterwards.”",
+   "story": [
+    "There is no record of the wedding; Stoughton’s book is not in the archive. [V] What there is, is Curtis’s sentence, written forty-nine years later for a clerk: *afterwards, in the year 1788, married the daughter of his father’s second wife.* [V] The sentence is built to make the marriage legal — no blood, two surnames, two houses folded into one by their parents first. [V/U] It does not say how. For how, the archive offers only the house itself: [C13 exploded view] a Stoughton farmhouse of the 1780s had a kitchen, a parlour, two chambers up and the garret, and a family of five or six in it, and a boy of nineteen and a girl of twenty-one would have passed each other on the stairs several times a day for six years. [U: the house plan is typical, not theirs]"
+   ],
+   "fiction": {
+    "head": "In the manner of *Fanny Hill* (1748): the vocabulary of the century, nothing the century would not print. All of it [F]. Both are adults — she 21, he 19 — and the file is silent on everything below.",
+    "body": [
+     "She had been told, by her mother and by the catechism, what a body was for, and had believed neither of them; it was the house that taught her. It taught her in winter, when the kitchen was the only warm room and the family sat close, and his knee, under the long table, came to rest against hers and did not move away, and she did not move hers; and both of them went on eating. It taught her on the stairs, which were narrow, so that whoever went up while another came down must turn sideways and be, for a moment, chest to chest in the dark, breathing each other’s breath; and it was remarkable, that spring, how often the stairs were wanted by both of them at once.",
+     "He was not a graceful boy. He was his father’s son, big in the shoulder, with hands that had already been at a plough for five years and did not know their own weight, so that when at last, in the hayloft — it was the hayloft; it is always the hayloft, because it is the one room in a farmhouse that nobody enters without a reason — when at last his hand found the small of her back it stayed there, heavy, like a hand that had been set down and forgotten, and the forgetting was what undid her. She turned. She found that she had been waiting to be turned to for some months. His mouth was clumsy and tasted of the cider they had both been drinking, and his beard, which was new, scratched, and none of this was anything like the catechism, and she pulled him down into the hay by the front of his shirt because she had decided to, and that — the deciding — was the sweetest thing of all, sweeter than his weight, sweeter than the heat of him through two layers of wool and one of linen, sweeter than the moment, some while later, when the wool and the linen were elsewhere and the hay was in her hair and she heard herself make a sound she had not known she owned. Below them the cows shifted. Across the yard, in the house, her mother was mending by the window and his father was asleep in a chair, and the two of them in the loft lay as still as they could, which was not very, and laughed into each other’s necks to keep from laughing aloud.",
+     "Afterwards — the word the clerk would choose — she lay with her cheek on his chest and counted his heartbeats back down to a walking pace and thought, with great clarity, that she would have to marry him now, and that it would be no hardship, and that her mother would see it on her face at supper, and that she did not care."
+    ]
+   },
+   "memento": {
+    "date": null,
+    "text": "1788",
+    "place": "Stoughton Corner, Mass.",
+    "pre": true,
+    "ground": "The ground is the same ground as S3.",
+    "lat": 42.1251,
+    "lon": -71.1023
+   },
+   "people": [
+    "curtis",
+    "susannah",
+    "mary",
+    "john"
+   ],
+   "ringLabel": [
+    "Curtis’s wife"
+   ],
+   "map": {
+    "head": "Where"
+   }
+  },
+  {
+   "id": "S5",
+   "feel": "loss",
+   "name": "One roof, two widows",
+   "years": "1792–1813",
+   "y0": 1792,
+   "y1": 1813,
+   "colour": "warmgrey",
+   "slot": "Twenty-one years in a house the archive never entered; eight children born in it; the only line about it is her mother’s: she lived in my family.",
+   "story": [],
+   "fiction": {
+    "head": "*Time Passes* — [F] throughout except the dates.",
+    "note": "invented throughout, except the dates",
+    "body": [
+     "December 1792, the father dead in the house; the body kept in the cold room until the ground could be opened. [V/U: date; the cold room is custom, not record] Then the years, which are not in any file.",
+     "Lucy first, then the baby of the death-year, Charlotte, who learns the stairs. [V: Bass order; 1792] The old woman — she is fifty, she is old — takes the chair by the window that was the dead man’s and does not give it back. [F] Spring; the brook; the peas. Summer, and the kitchen too hot to sit in, and the two women on the step shelling, not speaking, because there is nothing left to say that the other does not know. [F] John. A boy in July 1799 whom she names James Bates, after the man the army lost, so that the house will say his name again. [V: Bass; F: the reason] The century turns and nobody in Stoughton notices. [F] Nancy. Beriah, in the first week of a January. [V: 2 Jan 1803] A girl on New Year’s Day 1806, named Mary for the old woman, who is sixty-four. [V/U] Rain on the roof John Battles shingled. [F] Another Curtis, last, so that there are two of them in the house and nobody answers to the name. [V: Bass; F: the rest] Eight. The house fills; the house, which was two broken families, is one family now and has been for years, and the only evidence that it was ever anything else is that the old woman still, after twenty years, signs her name Battles with a cross and thinks of herself as Bates. [F]",
+     "Then one spring the wagons. [V: 1813]"
+    ]
+   },
+   "alt": {
+    "head": "*The father-in-law and the ghost* — [F] on a [V] frame.",
+    "note": "invented, on a frame the pages give",
+    "body": [
+     "For four years, 1788 to 1792, she was the wife of the son in the house of the father, and the father was a man of sixty-three who had buried one wife and married another and watched his son marry that other’s daughter under his own roof. [V: dates; U: his age] What John Battles thought of it is not recorded; what is recorded is that he let it happen in his house, and that his widow stayed in that house for the rest of her life, which is a kind of verdict. [V: p.7] [F:] Say he was kind to her. Say he called her daughter, in the end, as the law would, and that she called him Father, as Curtis did in his deposition, and that neither of them ever said the name of the woman whose chair Mary sat in, whose pans Susannah scoured, whose son Susannah had taken — Hannah Curtis, who had given the boy her own surname for a Christian name so that the house would say it twenty times a day. [V: the name; F: the rest]"
+    ]
+   },
+   "memento": {
+    "date": "1792-12-14",
+    "place": "Stoughton Corner, Mass.",
+    "pre": true,
+    "note": "The body waits for the thaw. [U: receiving-vault custom]",
+    "lat": 42.1251,
+    "lon": -71.1023
+   },
+   "people": [
+    "susannah",
+    "curtis",
+    "mary",
+    "john",
+    "charlotte",
+    "hannah",
+    "samuelAllen"
+   ],
+   "ringLabel": [
+    "One roof,",
+    "two widows"
+   ],
+   "map": {
+    "head": "Where"
+   }
+  },
+  {
+   "id": "S6",
+   "feel": "home",
+   "name": "Braintree, Vermont",
+   "years": "1813–37",
+   "y0": 1813,
+   "y1": 1837,
+   "colour": "hedge",
+   "slot": "They went where everyone went: north, to a town named for the one they had left.",
+   "story": [
+    "Braintree, Vermont, was chartered by the Vermont legislature on 1 August 1781, during the war, to a company of proprietors most of whom lived in Braintree, Massachusetts, which is why it carries the name. [U: charter date from the standard town histories — Bass p.14 has the proprietors’ table; confirm] The lots were “probably drawn by lottery,” on the authority of the Massachusetts town clerk Bass consulted. [V: Bass, c. p.14] The first settlers came in the 1780s; the town was organised in the 1790s. [U: Bass, “Early Settlements,” “The Town” — take dates from the text] The surnames that crossed are the surnames of Braintree, Massachusetts: Bass, Spear, Flagg. [V: `C11_surnames_carried.csv`; Bass memorials] Stoughton is not Braintree, but it was the next town but one, and Stoughton families went to the same hill: the Dubois and Fitts memorials in Bass are Stoughton families. [V: Bass pp. 130, 134] Curtis Battles “came to Vermont, bringing his family with him, and settled in Braintree about 1812, and bought of Samuel Bass, father of Jonathan Bass, the farm subsequently owned by Henry Bass, now by Allen H. Flint. Samuel Bass built the house and barn, and while they were being built he occupied the Block House.” [V: Bass p.115] Susannah dates the move to 1813: “before I left that country, which was in 1813.” [V: W.25,345 p.12] So the house she died in was built by a Bass, bought from a Bass, and went back to a Bass — and her daughter Nancy married a Bass in 1832. [V: Bass]",
+    "Why people moved [U, the standard account — mark it so]: eastern Massachusetts towns had been dividing the same farms for five generations; Vermont land was cheap, newly surveyed, and advertised by proprietors who needed settlers to hold their charters; the post-war debts and the 1786–87 insurrection had hollowed out the countryside; after 1800 the turnpikes made the hill towns of Orange County a week’s cart ride from the South Shore. The archive’s own measure [V]: `r5_migration` — of pension files for Massachusetts service, [n]% were sworn in Vermont; `q3_3` — the line of Massachusetts-born claimants resident in Vermont, by year."
+   ],
+   "blank": "r5_migration",
+   "margin": "C11_surnames_carried.csv holds its header and no rows, and its map counts 0 surnames on both sides: the three names rest on Bass’s memorials.",
+   "memento": {
+    "date": null,
+    "text": "June 1813",
+    "place": "on the road",
+    "pre": false,
+    "lat": null,
+    "lon": null
+   },
+   "people": [
+    "susannah",
+    "curtis",
+    "mary",
+    "samuelAllen",
+    "lois",
+    "isaac"
+   ],
+   "ringLabel": [
+    "Braintree,",
+    "Vermont"
+   ],
+   "map": {
+    "head": "Where.",
+    "line": [
+     "Braintree, Mass.",
+     "Braintree, Orange Co., Vt."
+    ]
+   }
+  },
+  {
+   "id": "S7",
+   "feel": "record",
+   "brand": "MOTHER",
+   "name": "Witness for her mother",
+   "years": "1837–45",
+   "y0": 1837,
+   "y1": 1845,
+   "colour": "ink",
+   "slot": "At ninety-five her mother was asked, under oath, in what year her first husband died, and said 1779, and was wrong, and was paid anyway.",
+   "story": [],
+   "fiction": {
+    "head": "In the manner Aubrey named (The Caretaker’s *Everywhere at the End of Time* — a phrase returning, each time with less of itself; Basinski’s *Disintegration Loops* for the tape wearing through). [F] in form; every fact [V].",
+    "note": "invented in its form; every phrase is the file’s",
+    "end": "the end of the loop",
+    "body": [
+     "She first married to James Bates who was a soldier. She first married to James Bates who was a soldier in the war of the Revolution, was in the Lexington fight. Was in the Lexington fight, Bunker Hill, and at several places near Boston. Near Boston the first years of the war. Continued in service as this declarant believes until his death in 1779. Until his death in 1779 being then in some part of the State of New York. This declarant believes. This declarant cannot state the place. She was informed of the fact. She was informed of the fact by General Lincoln’s post. By the post. Her said husband was in service about all the time from the commencement until his death. Until his death. About 1779. [V: all phrases from p.3, in the file’s own order, with the file’s own repetitions]",
+     "—",
+     "*Over.* She further declares that she afterwards married John Battles in the year 1782. With whom she lived about ten years. When he died. On the 11th of December. Since that time she has never married. Was a widow on the 4th day of July 1836. Still remains. Her Mary X Battles mark. [V: p.4]",
+     "—",
+     "The daughter, beside her, in her seventy-first year as she truly believes: *She remembers the buttons on his clothes were stamped the No. of the Regt.* Her Susannah X Battles mark. [V: p.6]",
+     "—",
+     "The Department, in Washington, four months later, in a different hand: *He died in service in May or June 1782.* [V: p.9] Nobody told her. The money came anyway: five hundred and sixty dollars, back-dated to a March seven years before, to a house on a hill where a woman of ninety-five sat in a chair and could not say where her husband was buried, which was true in 1782 and true in 1837 and is true now. [V/F: the chair]"
+    ]
+   },
+   "margin": "The pages read “the 14th of December” (p.4) and “as I verily believe” (p.6); the drafts have the 11th and “truly”.",
+   "memento": {
+    "date": "1837-07-31",
+    "place": "Braintree, Vt.",
+    "pre": false,
+    "lat": 43.962,
+    "lon": -72.705
+   },
+   "people": [
+    "mary",
+    "susannah",
+    "curtis",
+    "parish",
+    "hingham",
+    "lois",
+    "isaac"
+   ],
+   "ringLabel": [
+    "Witness for",
+    "her mother"
+   ],
+   "map": {
+    "head": "Where"
+   }
+  },
+  {
+   "id": "S8",
+   "feel": "her",
+   "brand": "HER MARK",
+   "name": "Her X",
+   "years": "1845",
+   "y0": 1845,
+   "y1": 1846,
+   "colour": "lemon",
+   "slot": "Monday, 17 March 1845: a woman of seventy-eight who cannot write swears, before her son-in-law, to a man she last saw in a poorhouse in Massachusetts thirty-two years before.",
+   "story": [
+    "It is mud season on Braintree Hill. [U: March in Vermont] Her son-in-law writes down what she says — Arunah Spear, who married Charlotte in 1819 and has been a justice of the peace for as long as anyone remembers — and two more Spears watch her make her mark, and when the paper reaches Washington the money will be sent care of a fourth. [V: Bass; W.25,345] None of this is strange to anyone in the room: the Spears came up from Braintree, Massachusetts, when the town was new; half her children married them; the town is not big. [V/U] What is strange is what she says. Asked about Samuel Allen’s war, she gives the names of five captains and where each of them *lived* — Braintree, Roxbury, “the corner of Weymouth and Hingham and Braintree near a place called the Cacheret” — and will not say that any of them commanded anything, only that they “were so called in the time of said war.” [V: p.12] She answers a military question with a map of her girlhood. [V, LEG2] And then, unasked, the one sentence with no hedge in it: *my father James Bates died in the army.* [V]",
+    "She had done this before, eight years earlier, in the same court, for her mother; it had worked; she knew where to put her X. [V]"
+   ],
+   "margin": "The pension page spells him Arannah (W.25,345 p.13); Bass, Arunah (p.115).",
+   "memento": {
+    "date": "1845-03-17",
+    "place": "Braintree, Vt.",
+    "pre": false,
+    "lat": 43.962,
+    "lon": -72.705
+   },
+   "people": [
+    "susannah",
+    "arannah",
+    "samuelSpear",
+    "nathan",
+    "charlotte",
+    "merrill",
+    "isaac",
+    "samuelAllen",
+    "lois",
+    "amariah",
+    "chloe"
+   ],
+   "ringLabel": [
+    "Her X"
+   ],
+   "map": {
+    "margin": "The CSV puts Amariah Spear at Branford, Conn.; the certificate on W.25,345 p. 2 reads “Braintree, Vermont”.",
+    "head": "Where"
+   }
+  },
+  {
+   "id": "S9",
+   "feel": "loss",
+   "name": "Last years",
+   "years": "1846–51",
+   "y0": 1846,
+   "y1": 1851,
+   "colour": "band",
+   "slot": "The file ends in 1845. She did not; she had six more years, a widowhood, and a winter burial.",
+   "story": [
+    "Everything we know about the last six years is on one stone, in two lines of a town history, and in the weather. [V] Curtis died in April, when the ground was opening; she died in January, when it was not, so the body would have waited in the vault by the meetinghouse until the thaw, which on that hill is May. [V: dates; U: the vault; the May photographs are the only evidence of the season] The stone gives her four more years than she gave herself; it was cut by someone who had never heard her say *as I truly believe.* [V/F] Eight weeks after she was buried, a grandson named Emery, nineteen, was killed by the cars in the valley below — the railroad had arrived while she was dying, and the town history records it in four words. [V: Bass p.116]"
+   ],
+   "margin": "Her oath of 1837 reads “as I verily believe” (W.17245 p.6). Emery was killed on 11 March, eight weeks after her death; if she waited in the vault for May, before her burial.",
+   "memento": {
+    "date": "1851-01-15",
+    "also": "1847-04-05",
+    "place": "Braintree Hill, Vt.",
+    "pre": false,
+    "lat": 43.97005,
+    "lon": -72.6881
+   },
+   "people": [
+    "susannah",
+    "curtis"
+   ],
+   "ringLabel": [
+    "Last years"
+   ],
+   "map": {
+    "head": "Where"
+   }
+  },
+  {
+   "id": "SA",
+   "feel": "record",
+   "name": "The archive around her",
+   "years": "1764–2026",
+   "gap": true,
+   "colour": "scribble",
+   "slot": "",
+   "story": [],
+   "lines": [
+    [
+     "80,000",
+     "The archive: M804, the Revolutionary War pension files, about 80,000 of them. [V, from STORY_threads]"
+    ],
+    [
+     "*",
+     "The OCR asterisk: *you can’t word-search a picture.* [V, from STORY_threads]"
+    ],
+    [
+     "VADER",
+     "A sentiment model from 2014 (Hutto & Gilbert), which ranked the pages. [V, from STORY_threads]"
+    ],
+    [
+     "4775 · 37",
+     "Seed 4775, draw 37: a random draw of pages, 8 Nov 2026. [V: WORKED_EXAMPLE]"
+    ],
+    [
+     "−0.992",
+     "Hers was the most negative page in the draw, and the score was wrong — it was the clerk’s formula, not her grief. [V: WORKED_EXAMPLE]"
+    ],
+    [
+     "Ginzburg",
+     "The evidential paradigm: reading the small, involuntary detail. [V, from STORY_threads]"
+    ]
+   ],
+   "margin": "The count of 80,000, and who put the files online, are still on the list to verify (how this was made).",
+   "memento": {
+    "date": null,
+    "text": "",
+    "place": "the archive",
+    "pre": false,
+    "lat": null,
+    "lon": null
+   },
+   "people": [
+    "susannah"
+   ],
+   "ringLabel": [
+    "The archive",
+    "around her"
+   ],
+   "map": {
+    "head": "No place."
+   }
+  },
+  {
+   "id": "SX",
+   "feel": "record",
+   "name": "After her: how she was found",
+   "years": "1851–2026",
+   "gap": true,
+   "colour": "floor",
+   "slot": "She was found by a mistake in a sentiment score; her last known descendant was found by a mistake in a surname.",
+   "story": [
+    "Two hundred and fifteen years after the X, a program that was looking for the saddest page in a random sample of two million found hers, and was wrong about why. [V] That is how she was found. How she was followed is a different kind of error: a son named Curtis who went to Iowa and married twice, a daughter named Roseanna who married a man from a village in the Alps called Lugrin, three generations of Lugrains in Dubuque, and then a Joe Davis who was “formerly Lugrain” and does not say why. [U: the trees] The trees stop there. An obituary from Delaware may or may not pick the thread up; it has a different birthday. [U] What is certain is the hill: the stone is still there, the maples are still there, somebody with an iPhone stood exactly here in May 2023 and the phone wrote down where. [V]"
+   ],
+   "margin": "From the X of 1845 to its finding in November 2026 is 181 years, not two hundred and fifteen.",
+   "memento": {
+    "date": null,
+    "text": "the day of the photographs, May 2023 (the day to come)",
+    "place": "Braintree Hill, Vt.",
+    "pre": false,
+    "note": "The maples in leaf; the dandelions open. [V: the photographs]",
+    "lat": 43.97005,
+    "lon": -72.6881
+   },
+   "people": [
+    "susannah",
+    "isaac",
+    "samuelAllen",
+    "arannah"
+   ],
+   "ringLabel": [
+    "After her:",
+    "how she was found"
+   ],
+   "map": {
+    "head": "Massachusetts → Vermont → Iowa → ?",
+    "inset": false,
+    "extent": {
+     "lat0": 38.4,
+     "lat1": 46.4,
+     "lon0": -92.2,
+     "lon1": -69.6
+    },
+    "trail": [
+     {
+      "lat": 42.1251,
+      "lon": -71.1023,
+      "name": "Stoughton, Mass.",
+      "at": [
+       -8,
+       15,
+       "end"
+      ]
+     },
+     {
+      "lat": 44.0,
+      "lon": -72.6833,
+      "name": "Braintree, Vt.",
+      "at": [
+       0,
+       -10,
+       "middle"
+      ]
+     },
+     {
+      "lat": 42.5,
+      "lon": -90.67,
+      "name": "Dubuque, Iowa",
+      "at": [
+       0,
+       17,
+       "middle"
+      ]
+     }
+    ],
+    "end": "?",
+    "margin": "The sheet widens for this stage alone, to take Dubuque (42.50 N, 90.67 W); its coastline is drawn for the Northeast only, so the west is blank."
+   }
+  }
+ ],
+ "eras": [
+  {
+   "name": "Imperial crisis",
+   "from": 1764,
+   "to": 1775
+  },
+  {
+   "name": "War of Independence",
+   "from": 1775,
+   "to": 1783
+  },
+  {
+   "name": "Confederation",
+   "from": 1783,
+   "to": 1789
+  },
+  {
+   "name": "Federalist republic",
+   "from": 1789,
+   "to": 1801
+  },
+  {
+   "name": "Jefferson’s republic",
+   "from": 1801,
+   "to": 1812
+  },
+  {
+   "name": "War of 1812",
+   "from": 1812,
+   "to": 1815
+  },
+  {
+   "name": "Era of Good Feelings",
+   "from": 1815,
+   "to": 1825
+  },
+  {
+   "name": "Jacksonian era",
+   "from": 1825,
+   "to": 1841
+  },
+  {
+   "name": "Pension acts",
+   "from": 1841,
+   "to": 1851
+  }
+ ],
+ "marks": [
+  {
+   "date": "1766-10-04",
+   "y": 1766.7561643835616,
+   "text": "1766 · born",
+   "her": false
+  },
+  {
+   "date": "1782-05-15",
+   "y": 1782.3671232876711,
+   "text": "1782 · father dies",
+   "her": false
+  },
+  {
+   "date": "1788-06-01",
+   "y": 1788.4153005464482,
+   "text": "1788 · marries Curtis",
+   "her": false
+  },
+  {
+   "date": "1792-12-14",
+   "y": 1792.950819672131,
+   "text": "1792 · John Battles dies",
+   "her": false
+  },
+  {
+   "date": "1813-06-01",
+   "y": 1813.4136986301369,
+   "text": "1813 · leaves Massachusetts",
+   "short": "1813 · north",
+   "her": false
+  },
+  {
+   "date": "1837-07-31",
+   "y": 1837.5780821917808,
+   "text": "1837 · her mark, for her mother",
+   "short": "1837 · her mark",
+   "her": true
+  },
+  {
+   "date": "1845-03-17",
+   "y": 1845.2054794520548,
+   "text": "1845 · her X, 17 March",
+   "short": "1845 · her X",
+   "her": true
+  },
+  {
+   "date": "1851-01-15",
+   "y": 1851.0383561643835,
+   "text": "1851 · dies",
+   "her": false
+  }
+ ],
+ "acts": [
+  {
+   "date": "1818-03-18",
+   "y": 1818.2082191780821,
+   "text": "act of 1818"
+  },
+  {
+   "date": "1832-06-07",
+   "y": 1832.431693989071,
+   "text": "1832"
+  },
+  {
+   "date": "1836-07-04",
+   "y": 1836.5054644808743,
+   "text": "1836: widows"
+  },
+  {
+   "date": "1843-03-03",
+   "y": 1843.1671232876713,
+   "text": "1843"
+  },
+  {
+   "date": "1848-02-02",
+   "y": 1848.0874316939892,
+   "text": "1848"
+  }
+ ],
+ "feels": {
+  "loss": "loss",
+  "love": "love",
+  "home": "home",
+  "record": "the record",
+  "her": "her"
+ },
+ "castLines": {
+  "susannah": "",
+  "james": "",
+  "mary": "",
+  "john": "",
+  "curtis": ""
+ },
+ "grave": {
+  "lat": 43.97005,
+  "lon": -72.6881,
+  "name": "Braintree Hill Cemetery, Hockman Hill Road, Braintree, Vermont"
+ },
+ "birth": "1766-10-04",
+ "death": "1851-01-15"
+}

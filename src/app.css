@@ -1,0 +1,210 @@
+
+.her-mark {
+  /* ── the paper and the ink ─────────────────────────────────────────── */
+  --paper: #efebe3; /* the beige page everything sits on */
+  --paper-hi: #f8f5ef; /* a sheet lifted off the page (the panels) */
+  --paper-lo: #e3ded3; /* a shade darker: hover, wells */
+  --ink: #15130f; /* the main text colour */
+  --ink-2: #3b3732; /* softer text */
+  --ink-3: #6e685f; /* captions, small labels */
+  --ink-4: #a49e93; /* the faintest marks */
+  --line: rgba(21, 19, 15, 0.24); /* hairlines and borders */
+
+  /* ── her colour: a scribe's red. Only for her: her life, her words, her mark ── */
+  --her: #a3271b;
+  --her-soft: rgba(163, 39, 27, 0.14);
+
+  /* ── the four feelings: what a moment did to her (rules, bars, halos) ── */
+  --loss: #c4832a; /* ochre: the war, a death */
+  --love: #e0266a; /* magenta: 1788, the boy in the house */
+  --home: #2d7635; /* green: a house, a beginning */
+  --record: #4764a7; /* cobalt: the record, the oaths, the other files */
+  --look: #e6d74f; /* lemon: only for "look here" highlights, never for text */
+  --context: #a3a8b1; /* scribble grey: everything else */
+  --feel: var(--her); /* the current stage's feeling (the Stage screen sets it) */
+
+  /* ── the ring's own colours: one per stage of her life (only the ring uses these) ── */
+  --ring-wash: #e7d8be;
+  --ring-teal: #6b9cad;
+  --ring-cobalt: #4764a7;
+  --ring-ceiling: #ea8e8f;
+  --ring-octagon: #e0266a;
+  --ring-warmgrey: #b4aca5;
+  --ring-hedge: #2d7635;
+  --ring-ink: #293e72;
+  --ring-lemon: #e6d74f;
+  --ring-band: #535458;
+  --ring-scribble: #a3a8b1;
+  --ring-floor: #fee1da;
+
+  /* ── the verification marks: V a page says it · U a tree or an inference · F invented ── */
+  --mark-v: var(--record);
+  --mark-u: var(--ink-3);
+  --mark-f: var(--love);
+
+  /* ── the two typefaces (loaded from Google Fonts in index.html / the Webflow embed) ── */
+  --display: 'Bodoni Moda', 'Bodoni 72', 'Didot', serif; /* heads and numbers, always heavy */
+  --serif: 'EB Garamond', 'Garamond', 'Times New Roman', serif; /* everything you read */
+
+  /* ── sizes: the design was drawn on a 1920 × 1200 canvas. --k is one pixel of that canvas,
+        shrunk to fit your window (whichever of width or height runs out first). Each size is
+        "N canvas pixels, but never smaller than X" so it stays readable on a phone. ── */
+  --k: min(calc(100vw / 1920), calc(100vh / 1200));
+  --t-chip: max(11.5px, calc(22 * var(--k))); /* the smallest: chips, stamps */
+  --t-label: max(12.5px, calc(26 * var(--k))); /* labels, keys, tags */
+  --t-cap: max(13.5px, calc(28 * var(--k))); /* captions */
+  --t-body: max(15px, calc(32 * var(--k))); /* text and quotations */
+  --t-head: max(19px, calc(46 * var(--k))); /* the head of a thing */
+  --t-head-s: max(16px, calc(34 * var(--k))); /* a worded head on a small thing */
+  --t-slot: max(20px, calc(44 * var(--k))); /* a stage's one big line */
+  --t-brand: max(22px, calc(40 * var(--k))); /* a stage's big word (DADDY, MOTHER …) */
+  --t-num: max(30px, calc(62 * var(--k))); /* big numerals */
+  --bar: max(50px, calc(92 * var(--k))); /* the height of a screen's head */
+  --foot: max(34px, calc(58 * var(--k))); /* the height of the key along a stage's foot */
+
+  /* the paper's grain, drawn by the browser from a tiny SVG noise filter */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .08 0 0 0 0 .07 0 0 0 0 .06 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* the box itself: as tall as the window, paper-coloured, its own little world */
+.her-mark {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink-2);
+  font-family: var(--serif);
+  font-size: var(--t-body);
+  line-height: 1.38;
+  font-variation-settings: 'opsz' 18;
+  -webkit-font-smoothing: antialiased;
+}
+/* the grain, laid over everything; pointer-events: none lets clicks pass through it */
+.her-mark::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  background-image: var(--grain);
+  background-size: 220px 220px;
+  opacity: 0.22;
+}
+
+
+/* plain elements, reset */
+
+.her-mark *,
+.her-mark *::before,
+.her-mark *::after {
+  box-sizing: border-box;
+}
+.her-mark h1,
+.her-mark h2,
+.her-mark h3,
+.her-mark h4,
+.her-mark p,
+.her-mark figure,
+.her-mark blockquote,
+.her-mark ul,
+.her-mark ol {
+  margin: 0;
+}
+.her-mark h1,
+.her-mark h2,
+.her-mark h3,
+.her-mark h4 {
+  color: var(--ink);
+  font-family: var(--display);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+.her-mark img {
+  display: block;
+  max-width: none;
+}
+.her-mark button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  text-align: inherit;
+}
+.her-mark a {
+  color: inherit;
+}
+.her-mark :focus-visible {
+  outline: 2px solid var(--her);
+  outline-offset: 2px;
+}
+.her-mark ::selection {
+  background: var(--her);
+  color: var(--paper);
+}
+
+
+
+
+/* ✏️ STEP 5 · CSS3 · small shared text styles */
+/*    A few looks used by many components: a caption, a small-capitals label, */
+/*    a margin note, and the lemon highlighter (==like this== in the data). */
+/* a caption, under its thing */
+.her-mark .cap {
+  font-size: var(--t-cap);
+  line-height: 1.3;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+/* small capitals: a label over a thing */
+.her-mark .kicker {
+  font-size: var(--t-chip);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+/* where the data is messy: a note in the margin, in italics */
+.her-mark .margin {
+  font-size: var(--t-cap);
+  font-style: italic;
+  line-height: 1.32;
+  color: var(--ink-2);
+}
+/* lit: lemon, like a highlighter pen, under the lower half of the words */
+.her-mark .lit {
+  background: linear-gradient(transparent 52%, var(--look) 52%, var(--look) 92%, transparent 92%);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  color: var(--ink);
+}
+
+/* ✏️ end of CSS3 */
+
+/* ✏️ STEP 6 · CSS4 · screens come and go */
+/*    Every screen fills the whole box. The fade-in is CSS: an animation that runs */
+/*    once when a screen appears. People who ask for less motion get none (last rule). */
+.her-mark .screen {
+  position: absolute;
+  inset: 0;
+  animation: her-mark-in 420ms ease-out both;
+}
+@keyframes her-mark-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .her-mark *,
+  .her-mark *::before,
+  .her-mark *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
